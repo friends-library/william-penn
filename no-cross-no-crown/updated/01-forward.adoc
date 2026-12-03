@@ -5,13 +5,13 @@ If any man will come after Me, let him deny himself,
 and take up his cross daily, and follow Me.
 ____
 
-[quote.epigraph, , 2 Tim. 4:7]
+[quote.epigraph, , 2 Tim. 4:7-8]
 ____
 I have fought a good fight, I have finished my course, I have kept the faith:
 Henceforth there is laid up for me a crown of righteousness, etc.
 ____
 
-== Forward
+== Foreword
 
 The treatise entitled "`No Cross, No Crown,`"
 written by William Penn (1644-1718)
@@ -35,7 +35,7 @@ as set forth in the Scriptures of Truth.
 In consequence of this change he endured much
 opposition from his relations and friends,
 and was even banished from his father`'s house.
-But neither these trials nor his subsequent imprisonment,
+But neither these trials nor his subsequent imprisonment
 could shake his constancy nor induce him to shrink from
 what he believed to be his religious duty.
 And God, whom he endeavored to serve and honor in the midst of scorn and reproach,
@@ -57,11 +57,11 @@ He thought, and felt, and wrote,
 as one sensible of the dignity and noble endowments of man,
 and of his high destiny as an immortal being.
 The solidity of the argument, the depth of Christian experience,
-the exalted morality and pure religion, with which the work is fraught,
+the exalted morality and pure religion with which the work is fraught,
 commend it to the serious and attentive perusal of all denominations of Christendom.
 
 [.signed-section-signature]
 William Evans & Thomas Evans
 
 [.signed-section-context-close]
-Editors of [.book-title]#The Friend`'s Library# -- 1837
+Editors of [.book-title]#The Friends`' Library# -- 1837
