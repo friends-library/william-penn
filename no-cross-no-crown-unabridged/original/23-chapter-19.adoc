@@ -127,9 +127,9 @@ Nay, he would not see the wife of Darius,
 famed for the most beautiful princess of the age; which with his other virtues,
 made Darius (the last Persian king) to say,
 "`If God has determined to take my empire from me, I wish it into the hands of Alexander,
-my virtuous enemy.
+my virtuous enemy.`"
 He hated covetousness; for though he left great conquests,
-he left no riches;`" which made him thus to answer one that asked him dying,
+he left no riches; which made him thus to answer one that asked him dying,
 "`Where he had hid his treasures:`" "`Among my friends,`" says he.
 He was wont to say, He owed more to his master for his education,
 than to his father for his birth; by how much it was less to live, than to live well.
@@ -624,7 +624,7 @@ but left to the circumstances of fact; in which no inconvenience was observed to
 * 9+++.+++ Pertinax.
 * 10+++.+++ Pescennius.
 * 11+++.+++ Alexander Severus.
-* 12+++.+++ Aurelainus.
+* 12+++.+++ Aurelianus.
 * 13+++.+++ Dioclesian.
 * 14+++.+++ Julian.
 * 15+++.+++ Theodosius.
@@ -916,7 +916,7 @@ Behold! by this we may see the wisdom and virtue that shined among the heathens.
 
 [.numbered]
 XII.
-Aurelianus, the emperor, having threat ened a certain town that had rebelled against him,
+Aurelianus, the emperor, having threatened a certain town that had rebelled against him,
 That he would not leave a dog alive therein;
 and finding the fear he raised brought them easily to their duty,
 bid his soldiers go kill all their dogs, and pardon the people.
@@ -935,7 +935,7 @@ Julian, coming to the empire, drove from the palace, troops of eunuchs, cooks, b
 &c. His reason was this, That having no women he needed no eunuchs;
 and loving simple plain meat, he needed no cooks: and he said,
 One barber would serve a great many.
-A good example for the luxuri ous Christians of our times.
+A good example for the luxurious Christians of our times.
 
 [.numbered]
 XV. Theodosius the younger was so merciful in his nature,
@@ -1085,9 +1085,9 @@ By Diviner Nature, is meant the intellectual soul; as to intellect,
 man approaches nigh to God; as to inferior senses, he recedeth from God.
 By chorus, the infinite joy of the blessed spirits, their immutable delight,
 // lint-disable invalid-characters
-styled by Homer, ἆσβεςος γέλως (inextinguishable laughter).
+styled by Homer, ἄσβεστος γέλως (inextinguishable laughter).
 For what greater pleasure, than to behold the serene aspect of God,
-and next him the ideas and forms of all things, more purely and trans parently,
+and next him the ideas and forms of all things, more purely and transparently,
 than secondarily, in created beings.
 The Pythagoreans had this distich, among those commonly called the Golden Verses:
 
@@ -1164,7 +1164,7 @@ O Crœsus! is attended with crosses.
 Thou appearest to me very rich, and king over many people;
 but the question thou askest I cannot resolve till I hear thou hast ended thy days happily:
 for he that hath much wealth is not happier than he that gets his bread from day to day,
-unless Providence continue those good things, and that he dieth well.
+unless Providence continue those good things, and that he dieth well.`"
 // lint-disable invalid-characters "œ"
 Solon, after his discourse, not flattering Crœsus, was dismissed,
 and accounted unwise that he neglected the present good out of regard to the future.
@@ -2104,7 +2104,7 @@ She giveth solid greatness, but debaseth that which is puffed up,
 and would be seen of men:
 she bringeth forth the image of God to be seen in the souls of men:
 and so from corporeal, she translateth into incorporeal things.`"
-Thus in the 90th epistle to Luculius.
+Thus in the 90th epistle to Lucilius.
 To Gallio, he writeth thus: "`All men, brother Gallio, are desirous to live happy,
 yet blind to the means of that blessedness.
 As long as we wander hither and thither, and follow not our guide,

@@ -21,12 +21,12 @@
 * 18+++.+++ Honour is used for service and esteem to all states and capacities: honour all men.
 * 19+++.+++ Yet there is a limitation, in a sense, to the righteous, by the Psalmist; to honour the godly, and contemn the wicked.
 * 20+++.+++ Little of this honour found in the world`'s fashions.
-* 21+++.+++ The third reason against them is, they moc and cheat people of the honour due to them.
+* 21+++.+++ The third reason against them is, they mock and cheat people of the honour due to them.
 * 22+++.+++ The author and his friends are for true honour.
 * 23+++.+++ The fourth reason is, that if the fashions carried true honour in them, the debauched could honour men, which cannot be.
 * 24+++.+++ The fifth reason is, that then men of spite, hypocrisy, and revenge, could pay honour, which is impossible.
 * 25+++.+++ The sixth reason is drawn from the antiquity of true honour.
-* 26+++.+++ The seventh reason is from the rise of the vain honour, and he teachers of it, wherein the clown, upon a comparison, excels the courtier for a man of breeding.
+* 26+++.+++ The seventh reason is from the rise of the vain honour, and the teachers of it, wherein the clown, upon a comparison, excels the courtier for a man of breeding.
 * 27+++.+++ The eighth reason against these honours is, that they may be had for money, which true honour cannot be.
 * 28+++.+++ The ninth and last reason is, because the holy Scripture expressly forbids them to true Christians.
 * 29+++.+++ As in the case of Mordecai.
@@ -141,7 +141,7 @@ that reproved us in secret for our disobedience;
 that as we abhorred to think of continuing in our old sins,
 so we feared to use lawful things, lest we should use them unlawfully.
 The words of the prophet were fulfilled on us:
-"`Where fore do I see every man with his hands on his loins, as a woman in travail?`"^
+"`Wherefore do I see every man with his hands on his loins, as a woman in travail?`"^
 footnote:[Jer. 30:6.]
 Many a pang and throe have we had; our heaven seemed to melt away,
 and our earth to be removed out of its place; and we were like men, as the apostle said,
@@ -335,14 +335,14 @@ Solomon`'s proverb will take place, and doubtless doth, upon the practice of thi
 that yields so much of that honour to a great many of Solomon`'s fools;
 who are not only silly men, but wicked too; such as refuse instruction,
 and hate the fear of the Lord;^
-footnote:[Prov. 13:18;]
+footnote:[Prov. 13:18.]
 which only maketh one of his wise men.
 
 [.numbered]
 XIV.
 And as virtue and wisdom are the same, so folly and wickedness.
 Thus Shechem`'s lying with Dinah, Jacob`'s daughter, is called:^
-footnote:[Gen. 34:7:]
+footnote:[Gen. 34:7.]
 so is the rebellion and wickedness of the Israelites in Joshua.^
 footnote:[Josh. 7:15.]
 The Psalmist expresses thus: "`My wounds stink, because of my foolishness:`"^
@@ -357,7 +357,7 @@ and in the greatness of his folly he shall go astray.`"^
 footnote:[Prov. 5:22-23.]
 Christ puts foolishness with blasphemy, pride, theft, murders, adulteries, wickedness,
 etc.^
-footnote:[Mark 7:10-12.]
+footnote:[Mark 7:21-23.]
 I was the more willing to add these passages,
 to show the difference that there is between the mind of the Holy Ghost,
 and the notion that those ages had of fools, that deserve not honour,
@@ -374,7 +374,7 @@ footnote:[Prov. 11:16.]
 that is, she keeps her credit: and by her virtue, maintains her reputation,
 of sobriety and chastity.
 In another place, "`It is an honour for a man to cease from strife:`"^
-footnote:[Prov. 20:3:]
+footnote:[Prov. 20:3.]
 that is, it makes for his reputation, as a wise and good man.
 Christ uses the word thus, where he says, "`A prophet is not without honour,
 save in his own country;`"^
@@ -716,7 +716,7 @@ who has taught us to be careful how we use and give
 attributes unto man by that most severe saying,
 "`That every idle word that man shall speak,
 he shall give an account thereof in the day of judgment.`"^
-footnote:[Matt. 12:3,6.]
+footnote:[Matt. 12:36.]
 And that which should warn all men of the latitude they take herein,
 and sufficiently justifies our tenderness is this,
 That man can scarcely commit greater injury and offence against Almighty God,
@@ -778,7 +778,7 @@ His words are these, and he speaks them not of the rabble but of the doctors,
 the great men, the men of honour among the Jews: "`They love,`" says he,
 "`the uppermost rooms at feasts,`"^
 footnote:[Matt. 23:6.]
-"`that is, places of greatest rank and respect; and greetings,`" that is,
+that is, places of greatest rank and respect; "`and greetings,`" that is,
 salutations of respect, such as pulling off the hat, and bowing the body are in our age;
 "`in the market-places,`"^
 footnote:[Mark 12:38; Luke 11:43.]
@@ -794,7 +794,7 @@ But he leaves it not here:
 he pursues this very point of honour above all the rest in his caution to his disciples;
 to whom he gave in charge thus: "`But be not ye called Rabbi; for one is your Master,
 even Christ, and all ye are brethren.`"^
-footnote:[Matt. 18:10-8-12.]
+footnote:[Matt. 23:8-12.]
 "`Neither be ye called Masters;
 but he that is greatest amongst you shall be your servant:
 and whoever shall exalt himself shall be abased.`"
