@@ -6,7 +6,7 @@
 * 3+++.+++ An ill child, subject, and servant.
 * 4+++.+++ Inhospitable.
 * 5+++.+++ No friend to any.
-* 6+++.+++ Dangerous and mischievous in power
+* 6+++.+++ Dangerous and mischievous in power.
 * 7+++.+++ Of all things, pride bad in ministers.
 * 8+++.+++ They claim prerogative above others.
 * 9+++.+++ And call themselves the clergy: their lordliness and avarice.
@@ -188,8 +188,8 @@ footnote:[Matt. 20:26.]
 
 [.numbered]
 IX. There is but one place to be found in the Holy Scripture,
-// lint-disable invalid-characters "κλήρυς"
-where the word _Clerus_ (κλήρυς), can properly be applied to the church,
+// lint-disable invalid-characters "κλῆρος"
+where the word _Clerus_ (κλῆρος), can properly be applied to the church,
 and they have got it to themselves; from whence they call themselves the clergy, that is,
 the inheritance or heritage of God.
 Whereas Peter exhorts the ministers of the gospel,
